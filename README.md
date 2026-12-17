@@ -4,7 +4,9 @@
 ![React](https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61dafb)
 ![Anime.js](https://img.shields.io/badge/Anime.js-4.4-f43f5e?style=flat-square)
 
-基于 **Next.js App Router** 与 **React** 构建的个人 Web 工程实验室，包含个人简介首页（`/`）与中文**文字实验室**（`/text-lab`），采用数据与界面分离结构，并支持静态构建导出。
+基于 **Next.js App Router** 与 **React** 构建的个人 Web 工程实验室，包含个人简介首页（`/`）与中文**文字实验室**（`/text-lab`），采用数据与界面分离结构，并支持静态构建与 GitHub Pages 自动部署。
+
+- 在线预览：[https://rui-whale.github.io/zero-to-tech/](https://rui-whale.github.io/zero-to-tech/)
 
 ## 功能与特点
 
