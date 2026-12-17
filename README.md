@@ -1,43 +1,52 @@
-# zero-to-tech-4-5 · Next.js 版（模块 4.5 配套代码）
+# zero-to-tech
 
-4.5 的终点成品：把 4.4 的 React 项目整体搬到 Next.js。网站长相不变；变的是路由层（手搓 `useRoute` → 文件夹路由）和入口（`index.html` + `main.jsx` + `App.jsx` → `app/`）。
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61dafb)
+![Anime.js](https://img.shields.io/badge/Anime.js-4.4-f43f5e?style=flat-square)
 
-## 跑起来
+基于 **Next.js App Router** 与 **React** 构建的个人 Web 工程实验室，包含个人简介首页（`/`）与中文**文字实验室**（`/text-lab`），采用数据与界面分离结构，并支持静态构建导出。
+
+## 功能与特点
+
+- **App Router 路由结构**：通过 `app/` 目录组织首页与文字实验室两个路由页面，由 `Nav.jsx` 结合 `<Link>` 与 `usePathname` 实现导航状态切换。
+- **数据与视图分离**：站点文案和内容统一维护在 `data/site.js`，页面组件无需改动即可更新展示内容。
+- **交互与动效**：使用 `animejs` 驱动卡片网格动效（`AnimatedCardGrid.jsx`），在文字实验室中通过 `InputCard.jsx` 与 `ResultCard.jsx` 完成输入与结果反馈。
+- **静态构建支持**：通过 `next.config.mjs` 支持静态构建输出，便于直接托管到静态页面服务。
+
+## 快速开始
 
 ```bash
 npm install
-npm run dev          # http://localhost:3000   （Next 默认端口是 3000）
+npm run dev
 ```
 
-## 把你的 4.4 项目（`zero-to-tech`）迁成这样：整包替换
+启动后访问 `http://localhost:3000`。
 
-1. 把 `~/zero-to-tech` 里**除隐藏的 `.git` 外的所有文件删掉**。
-2. 把本 demo 下的所有文件拷进去（`node_modules`、`.next` 不用拷）。
-3. 跑起来确认还是那个网站：
-   ```bash
-   npm install
-   npm run dev          # http://localhost:3000
-   ```
-4. 确认无误后 `git add` / `commit` / `push`。
+构建生产/静态版本：
 
-## 项目结构
-
-```
-app/                     ← 文件夹 = 路由
-  layout.jsx             ← 全站外壳（页面包裹 + import 8 个 css）
-  page.jsx               ← /         → 渲染 <HomeView />
-  text-lab/page.jsx      ← /text-lab → 渲染 <TextLabView />
-components/
-  Nav.jsx                ← <Link> + usePathname（"use client"）
-  HomeView.jsx           ← 4.4 的 HomePage 改名
-  TextLabView.jsx        ← 4.4 的 TextLabPage 改名
-  PageHeading.jsx        ← 同 4.4
-  InputCard.jsx          ← 同 4.4（"use client"）
-  ResultCard.jsx         ← 同 4.4（"use client"）
-  AnimatedCardGrid.jsx   ← 同 4.4（"use client"）
-css/                     ← 8 个 css，同 4.4
-data/site.js             ← 同 4.4
-next.config.mjs          ← 空 {}
+```bash
+npm run build
 ```
 
-相比 4.4，没了 `index.html`、`src/main.jsx`、`src/App.jsx`、`src/router/useRoute.js`——这一坨被 `app/` 取代了。
+## 目录结构
+
+```text
+zero-to-tech/
+├── app/
+│   ├── layout.jsx            # 全站外壳与全局样式引入
+│   ├── page.jsx              # 首页路由 (/)
+│   └── text-lab/page.jsx     # 文字实验室路由 (/text-lab)
+├── components/
+│   ├── Nav.jsx               # 顶部导航栏
+│   ├── HomeView.jsx          # 首页视图
+│   ├── TextLabView.jsx       # 文字实验室视图
+│   ├── PageHeading.jsx       # 页面标题组件
+│   ├── InputCard.jsx         # 输入交互卡片
+│   ├── ResultCard.jsx        # 结果展示卡片
+│   └── AnimatedCardGrid.jsx  # 动效卡片网格
+├── css/                      # 变量、重置、布局、卡片与响应式样式
+├── data/
+│   └── site.js               # 站点内容数据配置
+├── next.config.mjs
+└── package.json
+```
