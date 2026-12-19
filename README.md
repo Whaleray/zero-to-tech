@@ -6,7 +6,7 @@
 
 基于 **Next.js App Router** 与 **React** 构建的个人 Web 工程实验室，包含个人简介首页（`/`）与中文**文字实验室**（`/text-lab`），采用数据与界面分离结构，并支持静态构建与 GitHub Pages 自动部署。
 
-- 在线预览：[https://rui-whale.github.io/zero-to-tech/](https://rui-whale.github.io/zero-to-tech/)
+- 在线预览：[https://whaleray.github.io/zero-to-tech/](https://whaleray.github.io/zero-to-tech/)
 
 ## 功能与特点
 
