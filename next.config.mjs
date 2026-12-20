@@ -7,9 +7,6 @@ const nextConfig = {
   images: { unoptimized: true },
   basePath: isGithubActions ? '/zero-to-tech' : '',
   assetPrefix: isGithubActions ? '/zero-to-tech/' : '',
-  env: {
-    NEXT_PUBLIC_BASE_PATH: isGithubActions ? '/zero-to-tech' : '',
-  },
 };
 
 export default nextConfig;
