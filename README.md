@@ -1,5 +1,7 @@
 # zero-to-tech
 
+> **迁移提示**：个人主页已迁移至 [**Personal_profile**](https://github.com/Whaleray/Personal_profile)（[在线预览](https://whaleray.github.io/Personal_profile/)）。本仓库保留作为中文文字实验室（Text Lab）归档。
+
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-20232a?style=flat-square&logo=react&logoColor=61dafb)
 ![Anime.js](https://img.shields.io/badge/Anime.js-4.4-f43f5e?style=flat-square)
